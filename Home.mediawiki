@@ -1,3 +1,4 @@
+```
 Welcome to the Code_Dump wiki!
 
 “./” - sets the attention to the current file
@@ -59,3 +60,4 @@ Compressing and decompressing commands care about the suffix; for most other com
 	ex. “awk ‘/[phrase]/{getline; print}’ [location]” is used to fetch lines that match a specific 
 	phrase. It can be set equal to a variable be enclosing the command with a grave (`).
 “tail” - outputs the “tail,” or last section of a file (default 10 lines)
+```
